@@ -32,7 +32,8 @@ Demanda WAR: `6b600716-ac79-4446-8f20-f697d917eeba` · Squad Seals · Gestor Edg
 
 ## Pendências
 - Confirmar com o cliente: prazos de envio por estado, estoque e termos de garantia (o briefing pedia "confirmar"; a página não promete nada específico).
-- Foto do cilindro vazado RCH123 e da bomba P801 exatos (usei fotos genéricas da linha; o card da bomba elétrica cita "Ex.: modelo P801").
+- Ajustes do Edgar (15/12): P801 não é elétrica (removida); bomba elétrica de exemplo = HS5TW 700 bar 1,5 kW (foto enviada por ele); AVANTI.7 é modelo, não linha.
+- Foto do cilindro vazado RCH123 exato (usei foto genérica da linha).
 - Possível prova extra: pasta "31 ANOS" e vídeos institucionais no OneDrive — não usei porque não estão no briefing.
 - Repositório `scalecompanyads/rotec` + Vercel, depois da aprovação.
 - Mapa: contornos dos estados do pacote npm @svg-maps/brazil (MIT).
