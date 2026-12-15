@@ -6,13 +6,13 @@ Demanda WAR: `6b600716-ac79-4446-8f20-f697d917eeba` · Squad Seals · Gestor Edg
 "Riverlake no Brasil tem um só endereço: Rotec." — distribuição exclusiva + atendimento técnico que dimensiona o equipamento pela aplicação (não só pela tonelagem). CTA único: **Falar com especialista agora** (WhatsApp).
 
 ## Estrutura
-1. Hero céu (navy da marca) + cards de produto em arco 3D (vira carrossel no mobile)
+1. Hero céu (navy da marca), 1 botão + cards de produto em arco 3D (vira carrossel no mobile)
 2. Faixa rolante com a linha de produtos
 3. Linha Riverlake — 8 cards de produto (card inteiro abre WA com mensagem do tema)
 4. "Tonelagem sozinha não escolhe" — 6 parâmetros de dimensionamento + riscos (fundo escuro)
 5. Como funciona — 3 etapas com ícone
 6. Por que a Rotec — bento (exclusividade, especialista, linha completa, cotação rápida, Serra/ES, marcas Festo/Rexroth/WEG-Cestari/Hengst/Wika)
-7. Para quem / onde atendemos (ES sede; envio MG, GO, RJ, BA)
+7. Para quem (segmentos) + mapa "Onde atendemos" (SVG: sede Serra/ES, rotas para MG, GO, RJ e BA)
 8. FAQ com as 9 objeções do briefing
 9. CTA final + rodapé
 
@@ -35,3 +35,4 @@ Demanda WAR: `6b600716-ac79-4446-8f20-f697d917eeba` · Squad Seals · Gestor Edg
 - Foto do cilindro vazado RCH123 e da bomba P801 exatos (usei fotos genéricas da linha; o card da bomba elétrica cita "Ex.: modelo P801").
 - Possível prova extra: pasta "31 ANOS" e vídeos institucionais no OneDrive — não usei porque não estão no briefing.
 - Repositório `scalecompanyads/rotec` + Vercel, depois da aprovação.
+- Mapa: contornos dos estados do pacote npm @svg-maps/brazil (MIT).
