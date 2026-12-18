@@ -12,7 +12,7 @@ Demanda WAR: `6b600716-ac79-4446-8f20-f697d917eeba` · Squad Seals · Gestor Edg
 4. "Tonelagem sozinha não escolhe" — 6 parâmetros de dimensionamento + riscos (fundo escuro)
 5. Como funciona — 3 etapas com ícone
 6. Por que a Rotec — bento (exclusividade, especialista, linha completa, cotação rápida, Serra/ES, marcas Festo/Rexroth/WEG-Cestari/Hengst/Wika)
-7. Para quem (segmentos) + mapa "Onde atendemos" (SVG: sede Serra/ES, rotas para MG, GO, RJ e BA)
+7. Para quem (segmentos) + mapa "Onde atendemos" (SVG do Brasil inteiro: sede Serra/ES, envio para todos os estados)
 8. FAQ com as 9 objeções do briefing
 9. CTA final + rodapé
 
@@ -37,3 +37,4 @@ Demanda WAR: `6b600716-ac79-4446-8f20-f697d917eeba` · Squad Seals · Gestor Edg
 - Possível prova extra: pasta "31 ANOS" e vídeos institucionais no OneDrive — não usei porque não estão no briefing.
 - Repositório `scalecompanyads/rotec` + Vercel, depois da aprovação.
 - Mapa: contornos dos estados do pacote npm @svg-maps/brazil (MIT).
+- Ajustes do cliente (Thiago, 18/12): textos mais simples (sem "cara de IA"), botão flutuante maior com texto, "Onde atendemos" = Brasil todo, FAQ reescrito com respostas diretas, bombas não limitadas a 700 bar.
